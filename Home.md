@@ -8,3 +8,4 @@ Welcome to the wiki wiki!
 说明：关于第4步，当连接数不足时，如果程序A请求连接，并不会主动出发连接池获取连接，仍然需要等待HourceKeeping获取连接，这种获取方式类似于“轮询”的方式。如果始终获取不到，就会发生超时异常。
 
 [HikariCP](HikariCP)
+[spring-boot doc](spring-boot)
